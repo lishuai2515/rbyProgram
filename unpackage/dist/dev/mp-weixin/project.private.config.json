@@ -1,0 +1,124 @@
+{
+    "condition": {
+        "miniprogram": {
+            "list": [
+                {
+                    "name": "packageUser/pages/order/success",
+                    "pathName": "packageUser/pages/order/success",
+                    "query": "orderId=2982&price=1499&productId=5&state=3",
+                    "scene": null,
+                    "launchMode": "default"
+                },
+                {
+                    "name": "packageUser/pages/order/orderDetail",
+                    "pathName": "packageUser/pages/order/orderDetail",
+                    "query": "orderId=2981",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/product/product",
+                    "pathName": "packageUser/pages/product/product",
+                    "query": "id=5",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/task/momentsShare",
+                    "pathName": "packageUser/pages/task/momentsShare",
+                    "query": "robotId=593&orderNumber=9999&day=4",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/adopt/share",
+                    "pathName": "packageUser/pages/adopt/share",
+                    "query": "",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/adopt/guide",
+                    "pathName": "packageUser/pages/adopt/guide",
+                    "query": "",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/task/rbyInfoEdit",
+                    "pathName": "packageUser/pages/task/rbyInfoEdit",
+                    "query": "robotId=593",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/donate/gift",
+                    "pathName": "packageUser/pages/donate/gift",
+                    "query": "orderId=3628&expireTimeTs=1786746987704&orderNumber=null&version=限定版&versionId=3&giftId=2",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/order/orderList",
+                    "pathName": "packageUser/pages/order/orderList",
+                    "query": "",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/order/orderDetail",
+                    "pathName": "packageUser/pages/order/orderDetail",
+                    "query": "orderId=2954",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/donate/chooseOrder",
+                    "pathName": "packageUser/pages/donate/chooseOrder",
+                    "query": "",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/donate/giftNotice",
+                    "pathName": "packageUser/pages/donate/giftNotice",
+                    "query": "orderId=2974",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/donate/gift",
+                    "pathName": "packageUser/pages/donate/gift",
+                    "query": "",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "packageUser/pages/donate/giftNotice",
+                    "pathName": "packageUser/pages/donate/giftNotice",
+                    "query": "",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "pages/tabbar/rbyPage",
+                    "pathName": "pages/tabbar/rbyPage",
+                    "query": "",
+                    "launchMode": "default",
+                    "scene": null
+                },
+                {
+                    "name": "pages/tabbar/myPage",
+                    "pathName": "pages/tabbar/myPage",
+                    "query": "",
+                    "launchMode": "default",
+                    "scene": null
+                }
+            ]
+        }
+    },
+    "setting": {
+        "urlCheck": false,
+        "skylineRenderEnable": false
+    }
+}
