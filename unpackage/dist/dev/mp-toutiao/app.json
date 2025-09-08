@@ -1,0 +1,47 @@
+{
+  "pages": [
+    "pages/tabbar/homePage",
+    "pages/tabbar/myPage",
+    "pages/tabbar/rbyPage"
+  ],
+  "subPackages": [
+    {
+      "root": "packageUser",
+      "pages": [
+        "pages/address/address",
+        "pages/address/add",
+        "pages/order/orderDetail",
+        "pages/order/progress",
+        "pages/order/require",
+        "pages/order/success",
+        "pages/order/orderList",
+        "pages/product/product",
+        "pages/leaveWord/index",
+        "pages/adopt/share",
+        "pages/adopt/guide",
+        "pages/adopt/setting",
+        "pages/adopt/history",
+        "pages/adopt/contract",
+        "pages/three/three",
+        "pages/three/admins",
+        "pages/three/htmls",
+        "pages/adopt/processNew",
+        "pages/task/conversation",
+        "pages/task/rbyMoments",
+        "pages/task/rbyInfoEdit",
+        "pages/task/momentsShare",
+        "pages/donate/giftNotice",
+        "pages/donate/gift",
+        "pages/donate/chooseOrder"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#0a0821",
+    "backgroundColor": "#0a0821"
+  },
+  "component2": true,
+  "usingComponents": {}
+}

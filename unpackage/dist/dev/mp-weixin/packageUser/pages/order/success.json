@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "恭喜你",
+  "enablePullDownRefresh": false,
+  "disableScroll": false,
+  "usingComponents": {
+    "u-button": "/uni_modules/uview-ui/components/u-button/u-button"
+  }
+}

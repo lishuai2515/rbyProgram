@@ -1,0 +1,25 @@
+{
+    "id": "fuyu-MixSwiper",
+    "name": "视频（video）、图片混合轮播",
+    "displayName": "视频（video）、图片混合轮播",
+    "version": "0.1.1",
+    "description": "解决app上video层级过高问题，小程序、app、h5都可以使用，使用vue2编写，vue3需要自己修改一下代码",
+    "keywords": [
+        "video",
+        "swiper",
+        "视频",
+        "视频轮播",
+        "混合轮播"
+    ],
+    "dcloudext": {
+        "type": "component-vue",
+        "sale": {
+            "regular": {
+                "price": "0.00"
+            },
+            "sourcecode": {
+                "price": "0.00"
+            }
+        }
+    }
+}

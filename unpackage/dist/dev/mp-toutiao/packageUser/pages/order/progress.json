@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "订单进度",
+  "enablePullDownRefresh": false,
+  "disableScroll": false,
+  "usingComponents": {
+    "u-button": "/uni_modules/uview-ui/components/u-button/u-button",
+    "carousel": "/components/vear-carousel/vear-carousel"
+  }
+}

@@ -1,0 +1,1 @@
+<view class="content data-v-421e91b0"><web-view src="{{htmlUrl}}" data-event-opts="{{[['message',[['handleWebMessage',['$event']]]]]}}" bindmessage="__e" class="data-v-421e91b0"></web-view></view>

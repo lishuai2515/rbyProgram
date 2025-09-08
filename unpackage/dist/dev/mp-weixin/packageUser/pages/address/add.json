@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "地址编辑",
+  "enablePullDownRefresh": false,
+  "disableScroll": false,
+  "usingComponents": {
+    "u--textarea": "/uni_modules/uview-ui/components/u--textarea/u--textarea",
+    "u-button": "/uni_modules/uview-ui/components/u-button/u-button",
+    "u--input": "/uni_modules/uview-ui/components/u--input/u--input",
+    "u-picker": "/uni_modules/uview-ui/components/u-picker/u-picker"
+  }
+}

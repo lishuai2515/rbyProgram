@@ -1,0 +1,286 @@
+@charset "UTF-8";
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.content.data-v-4bee994e {
+  padding: 40rpx;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  padding-top: 200rpx;
+  position: relative;
+}
+.content .return.data-v-4bee994e {
+  width: 30rpx;
+  height: 40rpx;
+  padding-right: 40rpx;
+  padding-bottom: 40rpx;
+  padding-left: 20rpx;
+  position: absolute;
+  top: 100rpx;
+  left: 20rpx;
+  z-index: 100;
+}
+.content .header.data-v-4bee994e {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.content .header .img.data-v-4bee994e {
+  width: 180rpx;
+  height: 180rpx;
+  background-color: #fff;
+  border-radius: 100rpx;
+}
+.content .header .name.data-v-4bee994e {
+  font-size: 40rpx;
+  font-weight: 800;
+  margin: 20rpx 0;
+}
+.content .header .number.data-v-4bee994e {
+  color: #000;
+  font-size: 22rpx;
+  font-weight: 500;
+  padding: 10rpx 20rpx;
+  border-radius: 100rpx;
+  background: linear-gradient(90deg, #FFECC2 0%, #FFCE55 100%);
+}
+.content .nav.data-v-4bee994e {
+  margin-top: 40rpx;
+}
+.content .nav .nav_item.data-v-4bee994e {
+  border: 0.5px solid #FFFFFF99;
+  padding: 30rpx 40rpx;
+  border-radius: 20rpx;
+  background-color: #2f3035;
+  margin-bottom: 30rpx;
+}
+.content .nav .nav_item .item.data-v-4bee994e {
+  display: flex;
+  align-items: center;
+}
+.content .nav .nav_item .item .left.data-v-4bee994e {
+  width: 100rpx;
+  color: #FFFFFF99;
+  font-size: 24rpx;
+  margin-right: 20rpx;
+}
+.content .nav .nav_item .item .left1.data-v-4bee994e {
+  width: 140rpx;
+  display: flex;
+  align-items: center;
+}
+.content .nav .nav_item .item .left1 .img.data-v-4bee994e {
+  width: 20rpx;
+  height: 20rpx;
+  margin-right: 10rpx;
+}
+.content .nav .nav_item .item .right.data-v-4bee994e {
+  width: calc(100% - 100rpx);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #FFFFFFE5;
+  font-weight: 700;
+  font-size: 24rpx;
+}
+.content .nav .nav_item .item .right.data-v-4bee994e  .u-input {
+  padding: 0 !important;
+}
+.content .nav .nav_item .item .right.data-v-4bee994e  .u-input__content__field-wrapper__field {
+  font-size: 24rpx !important;
+  font-weight: 700 !important;
+  color: #FFF !important;
+}
+.content .nav .nav_item .item .right1.data-v-4bee994e {
+  width: calc(100% - 140rpx);
+}
+.content .nav .nav_item .line.data-v-4bee994e {
+  width: 100%;
+  height: 1rpx;
+  background-color: #FFFFFF33;
+  margin: 20rpx 0;
+}
+.content .nav .nav_foot.data-v-4bee994e {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100rpx;
+}
+.content .nav .nav_foot.data-v-4bee994e  .u-button {
+  width: 460rpx !important;
+  height: 90rpx;
+}
+.content .nav .nav_foot.data-v-4bee994e  .u-button__text {
+  font-size: 32rpx !important;
+}
+.content .nav .nav_foot .btn1.data-v-4bee994e  .u-button__text {
+  color: #FFFFFF99 !important;
+}
+.content .show.data-v-4bee994e {
+  width: 550rpx;
+  padding: 40rpx;
+  box-sizing: border-box;
+}
+.content .show .show_nav.data-v-4bee994e {
+  width: 100%;
+  border-radius: 40rpx;
+  background-color: #FFF;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.content .show .show_nav .title.data-v-4bee994e {
+  font-size: 34rpx;
+  font-weight: bold;
+  margin-bottom: 60rpx;
+  color: #0F2250;
+}
+.content .show .show_nav .text.data-v-4bee994e {
+  font-size: 28rpx;
+  color: #0F2250;
+}
+.content .show .show_nav .address.data-v-4bee994e {
+  padding: 10rpx;
+  margin-top: 10rpx;
+  border-radius: 10rpx;
+  background-color: #3a9cff;
+}
+.content .show .show_bottom.data-v-4bee994e {
+  width: 100%;
+  margin-top: 40rpx;
+}
+.content .show .show_bottom.data-v-4bee994e  .u-button {
+  width: 100%;
+  height: 90rpx !important;
+}
+.content .show1.data-v-4bee994e {
+  background-color: #2c2f4b;
+  padding: 40rpx;
+  border-radius: 20rpx;
+}
+.content .show1 .show1_nav.data-v-4bee994e {
+  width: 100%;
+  border-radius: 40rpx;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.content .show1 .show1_nav .title.data-v-4bee994e {
+  font-size: 34rpx;
+  font-weight: bold;
+  margin-bottom: 60rpx;
+  color: #FFF;
+}
+.content .show1 .show1_nav .colorList.data-v-4bee994e {
+  display: grid;
+  grid-row-gap: 15rpx;
+  grid-column-gap: 15rpx;
+  grid-template-columns: repeat(4, 1fr);
+  flex: 1;
+}
+.content .show1 .show1_nav .colorList .color_item.data-v-4bee994e {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 30rpx 0;
+}
+.content .show1 .show1_nav .colorList .color_item .img.data-v-4bee994e {
+  width: 110rpx;
+  height: 110rpx;
+  margin-bottom: 20rpx;
+}
+.content .show1 .show1_nav .colorList .color_item .text.data-v-4bee994e {
+  font-size: 24rpx;
+}
+.content .show1 .show1_nav .colorList .color_item1.data-v-4bee994e {
+  border-radius: 10rpx;
+  background: linear-gradient(180deg, rgba(197, 203, 255, 0.2) 0%, rgba(197, 203, 255, 0.1) 100%);
+}
+.content .show1 .show1_nav .show_bottom.data-v-4bee994e {
+  width: 100%;
+  margin-top: 40rpx;
+}
+.content .show1 .show1_nav .show_bottom.data-v-4bee994e  .u-button {
+  width: 100%;
+  height: 90rpx !important;
+}
+.content .show2.data-v-4bee994e {
+  width: 550rpx;
+  height: 430rpx;
+  padding: 40rpx;
+  box-sizing: border-box;
+  position: relative;
+}
+.content .show2 .show_nav.data-v-4bee994e {
+  width: 100%;
+  border-radius: 40rpx;
+  background-color: #FFF;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: absolute;
+  z-index: 100;
+  top: 0rpx;
+  left: 0;
+}
+.content .show2 .show_nav .title.data-v-4bee994e {
+  font-size: 34rpx;
+  color: #281725;
+  font-weight: bold;
+  margin-top: 30rpx;
+  margin-bottom: 70rpx;
+}
+.content .show2 .show_nav .img.data-v-4bee994e {
+  width: 100rpx;
+  height: 90rpx;
+  margin-bottom: 30rpx;
+}
+.content .show2 .show_nav .texts.data-v-4bee994e {
+  text-align: center;
+  margin-bottom: 80rpx;
+}
+.content .show2 .show_nav .texts .text.data-v-4bee994e {
+  font-size: 30rpx;
+  font-weight: 600rpx;
+  color: rgba(0, 0, 0, 0.8);
+}
+.content .show2 .show_bottom.data-v-4bee994e {
+  width: calc(100% - 80rpx);
+  position: absolute;
+  bottom: 40rpx;
+  left: 40rpx;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.content .show2 .show_bottom.data-v-4bee994e  .u-button {
+  width: 220rpx !important;
+  height: 90rpx !important;
+}
+
